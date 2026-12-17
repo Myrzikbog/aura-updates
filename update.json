@@ -1,0 +1,9 @@
+{
+  "versionCode": 504362,
+  "versionName": "1.261217.0602",
+  "apk": "https://raw.githubusercontent.com/Myrzikbog/aura-updates/main/AuraLauncher-504362.apk",
+  "sha256": "3fcb5059b1a43a97a89a0bfd4f3dee33e4ca075d2a06d1618bcc81c46d3d3e8f",
+  "size": 434194,
+  "notes": "Aura: much larger favorites, tiles and clock\n\n- favorites cards 272x153 -> 372x209dp (about three across the screen,\n  scroll right for more), icons 116dp, labels 21sp\n- app tiles 184dp tall, icons 84dp, labels 19sp, ~5 columns\n- clock 60 -> 96sp, date 26sp, greeting 16sp\n- gentler focus zoom so big cards stay on screen\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+  "published": "2026-12-17T06:04:17+00:00"
+}
